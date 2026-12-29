@@ -18,10 +18,12 @@ A list of books I want to keep track of.
 - New York 2140 by Kim Stanley Robinson
 - Winning the Wellstone Way by Jeff Blodgett and Bill Lofy
 - Korean Messiah by Grayson Lee
+- A Fabulous Debt: The Epic Story of How Bonds Built the Modern World by Robin Wigglesworth
+- Incorruptible: Why Good Companies Go Bad... and How Great Companies Stay Great by Eric Ries
 
 ### 2025
 - The squad: AOC and the hope of a po­lit­i­cal rev­o­lu­tion	by Ryan Grim
-- Disil­lu­sioned: ­five ­fam­i­lies and the un­rav­el­ing of Amer­i­ca's ­sub­urbs	Benjamin Herold
+- Disil­lu­sioned: ­five ­fam­i­lies and the un­rav­el­ing of Amer­i­ca's ­sub­urbs by Benjamin Herold
 - The new ur­ban cri­sis: how our c­i­ties are in­creas­ing inequal­i­ty, deep­en­ing seg­re­ga­tion, and ­fail­ing the mid­dle ­class--and what we ­can ­do about it.	Flori­da, Richard L
 - I who have n­ev­er ­known ­men Jac­que­line Harp­man. This is an incredible sci-fi book, I blew threw it because it was so good. Highly recommend. And then after reading it, go look up the context for the author's life.
 - Money: the true s­to­ry of a ­made-up thing. Gold­stein, Ja­cob
